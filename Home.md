@@ -1,4 +1,4 @@
-Welcome to the MeepleBnB wiki!
+# Welcome to the MeepleBnB wiki!
 
 ### MeepleBNB Design Documents
 
