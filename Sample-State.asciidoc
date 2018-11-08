@@ -1,4 +1,5 @@
 {
+  entities: {
   listing: {
     1: {
       id: 1,
@@ -37,4 +38,12 @@
       username: "Farmer Joe"
     }
   }
+  }, 
+  ui: {
+    loading: true/false
+  }, 
+  errors: {
+    login: ["Incorrect username/password]
+  },
+  session: { UserId:66 }
 }
