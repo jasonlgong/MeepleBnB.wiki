@@ -1,7 +1,7 @@
 # MVP list
 
 ## MVP List
-MeepleBnB, an AirBnB clone, is a property rental application that allows users to rent 
+MeepleBnB, an AirBnB clone, is a property rental application that allows users to view and book a rental location posted by host users.
 
 1. Hosting on Heroku
 
@@ -25,14 +25,8 @@ For each Spot, users are able to leave a review if they are logged in
 7. Production README
 
 
+### Bonus
 
-Find a Page…
-Home
-backend routes
-frontend routes
-mvp list
-sample state
-schema
-Clone this wiki locally
+1. User Profiles
 
-https://github.com/appacademy/bluebird.wiki.git
+2. Messaging
