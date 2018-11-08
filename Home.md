@@ -6,7 +6,7 @@
 
 * [Schema](https://github.com/mhpjay422/MeepleBnB/wiki/Schema)
 
-* [https://github.com/mhpjay422/MeepleBnB/wiki/Sample-State](Sample State)
+* [Sample State](https://github.com/mhpjay422/MeepleBnB/wiki/Sample-State)
 
 *
 
