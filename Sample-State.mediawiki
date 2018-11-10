@@ -6,19 +6,25 @@
       title: 'gamer pad',
       description: 'a lovely home with a full collection of games', 
       address: '1 Card Street', 
-      price: '$400'
+      price: '$400', 
+      latitude: 40.734829, 
+      longitude: -73.850169
     },
     2: {
       title: 'gamer pad',
       description: 'a gaming heaven', 
       address: '1 Cube Street', 
-      price: '$300'
+      price: '$300',
+      latitude: 48.734829, 
+      longitude: -79.850169
     },
     3: {
       title: 'gamer pad',
       description: 'play games with a ocean view', 
       address: '1 Dice Street', 
-      price: '$200'
+      price: '$200', 
+      latitude: 80.734829, 
+      longitude: -63.857149
     }
   },
   reviews: {
