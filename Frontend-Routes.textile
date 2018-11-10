@@ -1,0 +1,21 @@
+Frontend Routes
+
+/#/
+Index page
+Home page
+
+/users/:userId
+Show page
+Show a user profile
+
+/listing/new
+New page
+Create a listing
+
+/listing/:listingId
+Show page
+Show a listing
+
+/listings/:listingId/edit
+Edit page
+Edit a listing
