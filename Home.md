@@ -8,6 +8,6 @@
 
 * [Sample State](https://github.com/mhpjay422/MeepleBnB/wiki/Sample-State)
 
-*[Frontend Routes](https://github.com/mhpjay422/MeepleBnB/wiki/Frontend-Routes)
+* [Frontend Routes](https://github.com/mhpjay422/MeepleBnB/wiki/Frontend-Routes)
 
 *
