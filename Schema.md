@@ -18,14 +18,13 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| user id         | integer   | not null, foreign key     |
+| owner_id         | integer   | not null, foreign key     |
 | title           | string    | not null                  |
 | description     | string    | not null                  |
 | address         | string    | not null                  |
 | price           | integer   | not null                  |
 | latitude        | float     | not null                  |
 | longitude       | float     | not null                  |
-| rating          | float     | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 -----------------------------------------------------------
@@ -55,6 +54,7 @@
 | author_id       | integer   | not null, foreign key     |
 | listing_id      | integer   | not null, foreign key     |
 | body            | string    | not null                  |
+| rating          | float     | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 -----------------------------------------------------------
