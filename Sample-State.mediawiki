@@ -1,5 +1,27 @@
 {
   entities: {
+  user: {
+    5: {
+      id: 5,
+      name: "James Orchard Haliwell",
+      email: "gporgie@gmail.com",
+      rented_properties: [9898],
+      user_reviews:[3, 5, 8]
+    }, 
+    8: {
+      id: 8,
+      name: "George Mowgli",
+      email: "gjungle@gmail.com",
+      rented_properties: [7788],
+      user_reviews:[2, 4, 6] 
+    },
+    1984: {
+      id: 1984,
+      name: "Eric Arthur Blair",
+      email: "eblair@gmail.com",
+      rented_properties: [7788],
+      user_reviews:[3, 14, 15, 92, 653] 
+    }
   listing: {
     1: {
       id: 1,
