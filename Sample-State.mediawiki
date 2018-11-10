@@ -31,17 +31,20 @@
     8: {
       id: 41,
       authorId: 3835,
-      username: "Farmer John"
+      username: "Farmer John",
+      rating: 4
     }
     88: {
       id: 978,
       userId: 7685, 
-      username: "Farmer Jay"
+      username: "Farmer Jay", 
+      rating: 5
     },
     1: {
       id: 57,
       userId: 7545, 
-      username: "Farmer Joe"
+      username: "Farmer Joe", 
+      rating: null
     }
   }
   }, 
