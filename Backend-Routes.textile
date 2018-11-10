@@ -1,0 +1,61 @@
+**Backend Routes**
+<br/>
+<br/>
+<br/>
+*Users*
+
+***GET 
+/api/users
+User information of listing
+
+***POST
+/api/users
+Sign up
+<br/>
+<br/>
+<br/>
+*Session*
+
+***POST 
+/api/session
+Log in
+
+***DELETE 
+/api/session
+Log out
+<br/>
+<br/>
+<br/>
+*Listing*
+
+***GET 
+/api/listings
+All listings
+
+***GET 
+/api/listings/:id
+Returns a specific listing
+
+***POST
+/api/listings
+Creates a listing
+
+***PATCH
+/api/listings/:id
+Edit a listing
+
+***DELETE
+/api/listings/:id
+Delete a listing
+<br/>
+<br/>
+<br/>
+*Reviews*
+
+***POST
+/api/listings/:listing_id/reviews
+Write a review
+
+***DELETE
+/api/listings/:listing_id/reviews
+Delete a review
