@@ -1,7 +1,7 @@
 # Welcome to the MeepleBnB wiki!
 
 ### MeepleBNB Design Documents
-
+<br/>
 
 * [MVP List](https://github.com/mhpjay422/MeepleBnB/wiki/MVP-List)
 
